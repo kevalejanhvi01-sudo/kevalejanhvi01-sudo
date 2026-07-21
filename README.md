@@ -7,7 +7,7 @@
 
 - 📫 How to reach me **kevalejanhvi01@gmail.com**
 
-- 📄 Know about my experiences [• Data Analytics Projects • Power BI Dashboards](• Data Analytics Projects • Power BI Dashboards)
+- 📄 Know about my experiences • Data Analytics Projects • Power BI Dashboards
 
 - ⚡ Fun fact **I love transforming raw data into interactive dashboards and meaningful business insights.**
 

@@ -14,7 +14,6 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/www.linkedin.com/in/ janhvi-kevale-6779672b8" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/ janhvi-kevale-6779672b8" height="30" width="40" /></a>
-<a href="https://kaggle.com/janhvikevale" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="janhvikevale" height="30" width="40" /></a>
 <a href="https://instagram.com/missj_k01" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="missj_k01" height="30" width="40" /></a>
 <a href="https://www.hackerrank.com/@kevalejanhvi01" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="@kevalejanhvi01" height="30" width="40" /></a>
 </p>
